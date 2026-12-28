@@ -1,6 +1,6 @@
 attrs==21.2.0
 base58==2.1.0
-certifi==2024.7.4
+certifi @ https://patch.socket.dev/patch/pypi/certifi/2024.7.4/d60e0e84-86da-40d0-90dd-7816cde43a71/0d437e6a-d908-4fa1-b638-2169f493105c/certifi-2024.7.4-py3-none-any.whl#sha256=9f7f0368f97e110a4267972a839a0d097f88a2f079e55a236643694d26115069
 cffi==1.14.5
 chardet==4.0.0
 cheroot==8.5.2
